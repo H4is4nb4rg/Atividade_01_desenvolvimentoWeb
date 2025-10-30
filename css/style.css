@@ -1,0 +1,115 @@
+:root {
+  --primary: #00695c;
+  --secondary: #009688;
+  --light: #f9f9f9;
+  --dark: #333;
+  --radius: 8px;
+  --transition: 0.2s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  background: var(--light);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(90%, 1100px);
+  margin: auto;
+  padding: 1rem;
+}
+
+.site-header {
+  background: var(--primary);
+  color: white;
+  padding: 1rem 0;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: var(--transition);
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: var(--radius);
+  margin-top: 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+  color: var(--primary);
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  padding: 1rem;
+}
+
+label {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+input, select, textarea, button {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+}
+
+button {
+  background: var(--secondary);
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover {
+  background: var(--primary);
+}
+
+.site-footer {
+  background: var(--primary);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}

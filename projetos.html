@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projetos — Associação Exemplo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Associação Exemplo</h1>
+      <nav aria-label="Navegação Principal">
+        <ul class="nav">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article aria-labelledby="proj-title">
+      <h2 id="proj-title">Portal de Projetos</h2>
+      <p>Encontre oportunidades de voluntariado e como doar para cada projeto.</p>
+
+      <section class="project-list" aria-label="Lista de projetos">
+        <article class="project" aria-labelledby="p1-title">
+          <h3 id="p1-title">Projeto Alfabetização</h3>
+          <p>Descrição curta do projeto com indicadores de impacto.</p>
+          <ul>
+            <li>Meta: alfabetizar 200 crianças</li>
+            <li>Status: Em andamento</li>
+          </ul>
+        </article>
+
+        <article class="project" aria-labelledby="p2-title">
+          <h3 id="p2-title">Horta Comunitária</h3>
+          <p>Descrição curta do projeto com fotos e metas de sustentabilidade.</p>
+        </article>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year2"></span> Associação Exemplo</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

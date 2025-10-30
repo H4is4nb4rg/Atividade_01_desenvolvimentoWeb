@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Plataforma da ONG - missão, projetos e como ajudar">
+  <title>Associação AmiCão — Início</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Ir para o conteúdo</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="site-title">Associação AmiCão</h1>
+      <nav aria-label="Navegação Principal">
+        <ul class="nav">
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projetos.html">Projetos</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title">Nossa missão</h2>
+      <p>Promover inclusão social e desenvolvimento comunitário através de projetos transformadores.</p>
+      <img src="assets/images/placeholder-hero.jpg" alt="Voluntários em ação" width="1200" height="600">
+    </section>
+
+    <section class="about" aria-labelledby="about-title">
+      <h3 id="about-title">Quem somos</h3>
+      <p>Breve histórico, visão, missão e valores. Indique também dados de contato abaixo.</p>
+      <address>
+        <strong>Contato:</strong><br>
+        Rua Exemplo, 123 — Cidade/UF<br>
+        <a href="mailto:contato@exemplo.org">contato@exemplo.org</a>
+      </address>
+    </section>
+
+    <section class="highlights" aria-labelledby="highlights-title">
+      <h3 id="highlights-title">Destaques</h3>
+      <ul>
+        <li>Projetos ativos: <strong>12</strong></li>
+        <li>Voluntários cadastrados: <strong>450</strong></li>
+        <li>Doadores: <strong>320</strong></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Associação AmiCão — Transparência e responsabilidade.</p>
+      <p><a href="projetos.html">Projetos</a> · <a href="cadastro.html">Seja voluntário</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
